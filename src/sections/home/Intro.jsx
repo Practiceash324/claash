@@ -1,0 +1,2 @@
+import {Link} from 'react-router'
+export default function Intro(){return <section className="bg-wine/60"><div className="wrap section grid gap-8 md:grid-cols-2"><h2>Marketing, measurement and teaching in one practice</h2><div><p>Ads bring people in. Tracking shows what they did next. Analytics turns that into a decision. I work across all three, and I teach them, which keeps me explaining things plainly.</p><Link className="link mt-5 inline-block" to="/about">More about me</Link></div></div></section>}

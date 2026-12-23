@@ -1,0 +1,3 @@
+import {Link} from 'react-router'
+import {posts} from '../data/posts'
+export default function Blogs(){return <section className="wrap section"><h1 className="text-4xl sm:text-5xl">Blogs</h1><p className="mt-4 text-muted">Notes on performance marketing, tracking and measurement.</p>{posts.length?posts.map(p=><article key={p.slug} className="mt-8 border-t border-white/15 pt-6"><h2 className="!text-2xl"><Link className="hover:text-cyan" to={`/blogs/${p.slug}`}>{p.title}</Link></h2><p className="text-muted">{p.date}</p><p>{p.summary}</p></article>):<p className="mt-8">No posts published yet.</p>}</section>}
