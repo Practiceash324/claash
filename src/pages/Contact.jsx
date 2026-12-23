@@ -1,3 +1,0 @@
-import site from '../data/site.json'
-export default function Contact(){return <section className="wrap section"><h1 className="text-4xl sm:text-5xl">Contact me</h1><p className="mt-5 max-w-2xl">For marketing, tracking, consultation, training or speaking enquiries, send me a message on LinkedIn.</p>
-<div className="glass mt-8 max-w-xl p-6"><h2 className="!text-xl">It helps to include</h2><ul className="my-4 list-disc pl-5 text-muted"><li>What your business or organisation does</li><li>What you want help with</li><li>Your website, if relevant</li></ul><a className="btn btn-primary" href={site.linkedin} target="_blank" rel="noreferrer">Message me on LinkedIn</a></div></section>}
